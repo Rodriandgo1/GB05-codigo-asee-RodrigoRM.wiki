@@ -61,7 +61,7 @@ Cada incidencia se resolvió siguiendo el flujo de trabajo de la asignatura: cre
 * **Regla:** `'ultimo' is not modified in this loop.` (**Bug - Blocker**)
 * **Ubicación:** `frontend-ui/src/paginas/admin/AdminMetricasPage.jsx:42`
 * **Problema:** la variable `ultimo` participaba en la condición del bucle sin actualizarse dentro de su cuerpo, generando riesgo de iteración infinita o condición invariante.
-* **Solución:** 
+* **Solución:** reemplazado el *while* de diasEntre por un cálculo previo del número de días y Array.from, eliminando el aviso de SonarCloud sobre `ultimo` sin modificar en la condición. Mantenido el comportamiento original (fechas inclusivas, tope de 63 días y con cambios de horario) y añadida la constante MS_POR_DIA.
 
 #### 2. Saneamiento de parámetro frente a Client-Side Request Forgery (`analitica.js`)
 * **Regla:** `Client-side requests should not be vulnerable to forging attacks` (`jssecurity:S8476` - **Vulnerability**)
