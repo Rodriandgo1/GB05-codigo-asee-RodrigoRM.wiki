@@ -4,7 +4,7 @@
 
 * **Repositorio GitHub (fork público):** https://github.com/Rodriandgo1/GB05-codigo-asee-RodrigoRM
 * **Proyecto en SonarCloud:** https://sonarcloud.io/project/overview?id=Rodriandgo1_GB05-codigo-asee-RodrigoRM
-* **Componente(s) analizado(s):** `frontend-ui` (Interfaz de usuario web desarrollada en React / JavaScript)
+* **Componente(s) analizado(s):** `frontend-ui` (interfaz de usuario web desarrollada en React / JavaScript)
 * **Rama principal:** `main`
 
 ---
