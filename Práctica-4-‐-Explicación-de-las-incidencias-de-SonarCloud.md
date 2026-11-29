@@ -96,3 +96,7 @@ Tras fusionar las 5 Pull Requests en `main`, GitHub Actions ejecutó automática
 
 * **Línea base (análisis inicial):** se registraron las incidencias originales del componente `frontend-ui` antes de realizar cambios en el código fuente.
 * **Análisis final (tras las 5 PRs):** en la vista **Overview** de la rama `main` y en las gráficas históricas de la pestaña **Activity** (*Issues*, *Reliability*, *Security* y *Maintainability*) se observa el descenso progresivo de incidencias entre el punto inicial y el estado final tras cada *merge*.
+
+### Estado del Quality Gate y cobertura de código nuevo
+
+El *Quality Gate* por defecto de SonarCloud (*Sonar way*) aparece en estado **Failed** exclusivamente porque exige un mínimo del **80 % de cobertura de tests sobre el código nuevo** (*Coverage on New Code*) y el análisis registra un **0,0 %** al no incluir un informe de cobertura (`lcov.info`). Las 12 líneas nuevas contabilizadas sin cubrir corresponden únicamente a las correcciones aplicadas en la lógica JavaScript de `AdminMetricasPage.jsx` (8 líneas) y `analitica.js` (4 líneas). Tal como indica la guía de la asignatura, la configuración de informes de cobertura es opcional y no invalida el análisis ni la reducción efectiva de incidencias reflejada en la pestaña *Activity*.
